@@ -1,0 +1,2 @@
+# This project is model-based and requires no empirical data files.
+# All experiments use analytical Black-Scholes formulas and simulated paths.

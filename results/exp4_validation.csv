@@ -1,0 +1,5 @@
+Agent,x0_i,Budget Error,P(A_i),Target alpha_i,Prob Error,Distorted from unc.
+Agent 1,5.0,1.00e-02,0.1990,0.2,9.76e-04,False
+Agent 2,4.0,8.00e-03,0.2005,0.2,5.49e-04,False
+Agent 3,3.0,6.13e-03,0.1990,0.2,9.77e-04,True
+Agent 4,2.0,1.85e-03,0.2007,0.2,6.84e-04,True

@@ -1,0 +1,10 @@
+Parameter Set,Regime,Budget Error X1,Budget Error X2,P(X2>=beta1*X1),Target alpha2
+baseline a2=0.2 b1=0.9,infinite_equilibrium,6.00e-03,4.50e-03,0.1898,0.2
+a2=0.1 b1=0.9,infinite_equilibrium,6.00e-03,4.55e-03,0.0943,0.1
+a2=0.3 b1=0.9,infinite_equilibrium,6.00e-03,4.01e-03,0.2887,0.3
+a2=0.5 b1=0.9,infinite_equilibrium,6.00e-03,4.51e-03,0.4880,0.5
+a2=0.7 b1=0.9,infinite_equilibrium,6.00e-03,3.18e-03,0.6849,0.7
+a2=0.2 b1=0.7,infinite_equilibrium,6.00e-03,4.07e-03,0.0601,0.2
+a2=0.2 b1=0.8,infinite_equilibrium,6.00e-03,4.29e-03,0.1990,0.2
+a2=0.2 b1=0.9,infinite_equilibrium,6.00e-03,4.50e-03,0.1898,0.2
+a2=0.2 b1=0.999,infinite_equilibrium,6.00e-03,4.72e-03,0.1416,0.2
